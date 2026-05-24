@@ -1,0 +1,271 @@
+{
+  "setName": "ME02.5",
+  "setID": "me02.5",
+  "setReleaseDate": "2023-03-31",
+  "cards": [
+    {
+      "cardID": "218",
+      "cardName": "Tangela da Érica",
+      "pokemonName_en": "Erika's Tangela",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "buchi"
+    },
+    {
+      "cardID": "219",
+      "cardName": "Beautifly",
+      "pokemonName_en": "Beautifly",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Mori Yuu"
+    },
+    {
+      "cardID": "220",
+      "cardName": "Dustox",
+      "pokemonName_en": "Dustox",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "IKEDA Saki"
+    },
+    {
+      "cardID": "221",
+      "cardName": "Budew",
+      "pokemonName_en": "Budew",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Yoko Hishida"
+    },
+    {
+      "cardID": "222",
+      "cardName": "Magcargo do Ethan",
+      "pokemonName_en": "Ethan's Magcargo",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Hideki Ishikawa"
+    },
+    {
+      "cardID": "223",
+      "cardName": "Numel",
+      "pokemonName_en": "Numel",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Yoshimi Miyoshi"
+    },
+    {
+      "cardID": "224",
+      "cardName": "Salazzle",
+      "pokemonName_en": "Salazzle",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Dsuke"
+    },
+    {
+      "cardID": "225",
+      "cardName": "Scorbunny",
+      "pokemonName_en": "Scorbunny",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Yuu Nishida"
+    },
+    {
+      "cardID": "226",
+      "cardName": "Psyduck",
+      "pokemonName_en": "Psyduck",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "REND"
+    },
+    {
+      "cardID": "227",
+      "cardName": "Snorunt",
+      "pokemonName_en": "Snorunt",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Dsuke"
+    },
+    {
+      "cardID": "228",
+      "cardName": "Weavile",
+      "pokemonName_en": "Weavile",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Uninori"
+    },
+    {
+      "cardID": "229",
+      "cardName": "Heliolisk",
+      "pokemonName_en": "Heliolisk",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Takeshi Nakamura"
+    },
+    {
+      "cardID": "230",
+      "cardName": "Vikavolt",
+      "pokemonName_en": "Vikavolt",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Tonji Matsuno"
+    },
+    {
+      "cardID": "231",
+      "cardName": "Wattrel da Kissera",
+      "pokemonName_en": "Iono's Wattrel",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "mingo"
+    },
+    {
+      "cardID": "232",
+      "cardName": "Marill",
+      "pokemonName_en": "Marill",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Rond"
+    },
+    {
+      "cardID": "233",
+      "cardName": "Misdreavus",
+      "pokemonName_en": "Misdreavus",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "mashu"
+    },
+    {
+      "cardID": "234",
+      "cardName": "Banette",
+      "pokemonName_en": "Banette",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "YASHIRO Nanaco"
+    },
+    {
+      "cardID": "235",
+      "cardName": "Togekiss",
+      "pokemonName_en": "Togekiss",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "satoma"
+    },
+    {
+      "cardID": "236",
+      "cardName": "Slurpuff",
+      "pokemonName_en": "Slurpuff",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Yoshimoto Yoshimon"
+    },
+    {
+      "cardID": "237",
+      "cardName": "Trevenant do Lupo",
+      "pokemonName_en": "Hop's Trevenant",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Tomowaka"
+    },
+    {
+      "cardID": "238",
+      "cardName": "Mimikyu da Equipe Rocket",
+      "pokemonName_en": "Team Rocket's Mimikyu",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "GOSSAN"
+    },
+    {
+      "cardID": "239",
+      "cardName": "Dugtrio da Equipe Rocket",
+      "pokemonName_en": "Team Rocket's Dugtrio",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Whisker"
+    },
+    {
+      "cardID": "240",
+      "cardName": "Hitmontop",
+      "pokemonName_en": "Hitmontop",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "osare"
+    },
+    {
+      "cardID": "241",
+      "cardName": "Medicham",
+      "pokemonName_en": "Medicham",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "KEIICHIRO ITO"
+    },
+    {
+      "cardID": "242",
+      "cardName": "Carbink",
+      "pokemonName_en": "Carbink",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "sui"
+    },
+    {
+      "cardID": "243",
+      "cardName": "Mightyena",
+      "pokemonName_en": "Mightyena",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Yano Keiji"
+    },
+    {
+      "cardID": "244",
+      "cardName": "Spiritomb da Cíntia",
+      "pokemonName_en": "Cynthia's Spiritomb",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "hncl"
+    },
+    {
+      "cardID": "245",
+      "cardName": "Obstagoon de Galar",
+      "pokemonName_en": "Galarian Obstagoon",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Krgc"
+    },
+    {
+      "cardID": "246",
+      "cardName": "Mawile",
+      "pokemonName_en": "Mawile",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "sowsow"
+    },
+    {
+      "cardID": "247",
+      "cardName": "Dreepy",
+      "pokemonName_en": "Dreepy",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Jerky"
+    },
+    {
+      "cardID": "248",
+      "cardName": "Drakloak",
+      "pokemonName_en": "Drakloak",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Jerky"
+    },
+    {
+      "cardID": "249",
+      "cardName": "Staraptor do Lauro",
+      "pokemonName_en": "Larry's Staraptor",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "kantaro"
+    },
+    {
+      "cardID": "250",
+      "cardName": "Rotom Ventilador",
+      "pokemonName_en": "Fan Rotom",
+      "rarity": "IR",
+      "pokedexNumber": 0,
+      "cardIllustrator": "Yukihiro Tada"
+    }
+  ]
+}
